@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="11.624">
+<testsuite name="web\user-registration.spec.ts" timestamp="2026-12-23T02:31:54.069Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.126" errors="0">
+<testcase name="Successful customer registration @master @sanity @regression @web" classname="web\user-registration.spec.ts" time="8.126">
+<system-out>
+<![CDATA[✅ Customer registration completed successfully!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
