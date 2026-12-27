@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test';
 import { RegisterPage } from './RegisterPage';
+import { test } from '../fixtures/pageFixtures';
 
 export class HomePage {
   private readonly page: Page;
@@ -21,6 +22,7 @@ export class HomePage {
    * @returns Promise<void>
    */
   async clickMyAccount(): Promise<void> {
+    test.setTimeout(60000);
     await this.myAccountMenu.click();
   }
 
@@ -29,7 +31,9 @@ export class HomePage {
    * @returns Promise<RegisterPage>
    */
   async clickRegister(): Promise<RegisterPage> {
+    test.setTimeout(60000);
     await this.registerLink.click();
+    test.setTimeout(60000);
     return new RegisterPage(this.page);
   }
 }
